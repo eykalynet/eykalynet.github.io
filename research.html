@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Working papers and data projects by Erika Salvador." />
+    <title>Research | Erika Salvador</title>
+    <link rel="stylesheet" href="styles.css?v=20261224d" />
+  </head>
+  <body>
+    <main>
+      <header class="page-header">
+        <p class="site-name"><a href="index.html">erika salvador</a></p>
+        <nav aria-label="Pages"><a href="research.html" aria-current="page">research</a> <a href="experience.html">experience</a> <a href="honors.html">honors</a> <a href="art.html">art</a></nav>
+      </header>
+      <h1 class="visually-hidden">research</h1>
+
+      <section aria-labelledby="papers-heading">
+        <details class="section" open>
+          <summary><h2 id="papers-heading">working papers</h2><span class="gist">rice tariffs, marriage, Mount Pinatubo, grandparents</span></summary>
+          <ul class="entries papers-list">
+            <li>
+              <span class="entry-title">Tariff Pass-Through for a Partly Imported Staple: Evidence from the Philippines’ 2024 Rice Tariff Reduction</span>
+              <p class="paper-links"><a href="https://github.com/eykalynet/rice-tariff/blob/main/paper/main.pdf">paper (PDF)</a> · <a href="https://github.com/eykalynet/rice-tariff">data and code</a></p>
+              <p class="highlight">After the July 2024 tariff cut, the landed cost of imported rice fell by about a fifth within a month, while retail prices came down only gradually.</p>
+              <figure class="paper-figure">
+                <img src="assets/papers/rice.png" alt="Line chart of Philippine retail rice prices and the landed cost of imported rice, January 2023 to August 2025" width="440" height="245" loading="lazy" />
+                <figcaption>Regular-milled rice. Landed cost is the Thai 5% broken export price in pesos, plus the tariff.</figcaption>
+              </figure>
+              <details class="abstract">
+                <summary>abstract</summary>
+                <p>In July 2024, the Philippines cut its rice tariff from 35 to 15 percent, which lowered the landed cost of imported rice by about PHP 7 (Philippine pesos) per kilogram. World rice prices were falling at the same time, so I compare Philippine retail prices with a synthetic Philippines built from the retail rice prices of other Asian countries. If imports set the price of all rice, full pass-through would have lowered retail prices by about 15 percent. The estimates rule this out through December 2024. In the main specification, Philippine prices over July to December rose by about 1 percent or fell by about 2 percent relative to this comparison, depending on the base period. Most estimates are consistent with no effect. Whether they are also consistent with a decline of about 4 percent, expected if only imported rice became cheaper, or of about 6 percent by December, expected if the tariff passed through at the rate at which world-price changes did before the cut, depends on the base period. Landed cost fell by PHP 14.7 per kilogram, less than half of it because of the tariff, and wholesale prices by only PHP 3.1. The spread between them widened about as much as earlier movements in import costs would predict. If imports would have been the same without the cut, the government gave up about PHP 31 billion in tariff revenue over the 14 months to August 2025. Households would have saved about PHP 30 billion on rice over the same months had the tariff passed through at the world-price rate.</p>
+              </details>
+            </li>
+            <li>
+              <span class="entry-title">I Can Buy Myself Flowers? Women’s Education and Marital Matching in the Philippines, 1990–2010</span>
+              <p class="highlight">Between 1990 and 2010, the share of people with no partner rose most among men with primary schooling or less, by 7.9 percentage points.</p>
+              <figure class="paper-figure">
+                <img src="assets/papers/marriage.png" alt="Bar chart of the change in the share with no partner by sex and schooling, 1990 to 2010; men with primary schooling or less rose most, by 7.9 points" width="440" height="185" loading="lazy" />
+                <figcaption>Women aged 25–34 and men aged 25–39. Philippine census data from IPUMS International.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <span class="entry-title">Land Destruction and the Decline of Farm Employment: Evidence from Mount Pinatubo</span>
+              <p class="highlight">Towns with ten percentage points more of their land buried by lahars had a farm share of employment about 3.4 points lower, with no detectable recovery by 2010. The estimate is smaller, at 0.2 to 1.9 points, once towns are allowed to follow different trends based on their pre-eruption characteristics.</p>
+              <figure class="paper-figure">
+                <img src="assets/papers/pinatubo.png" alt="Estimates of the change in the farm share of employment per ten points of lahar cover: minus 3.6 in 1995, minus 3.4 in 2000, minus 3.3 in 2010" width="440" height="220" loading="lazy" />
+                <figcaption>Baseline estimates per ten points of lahar cover, relative to 1990, with 95% confidence intervals.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <span class="entry-title">It Takes a Grandparent: Parental Absence and Children’s Schooling in Asia</span>
+              <p class="highlight">In Thailand and Bangladesh, teenagers living with neither parent are more often in school when a grandparent is in the home.</p>
+              <figure class="paper-figure">
+                <img src="assets/papers/grandparents.png" alt="Two line charts of school attendance by age in Thailand and Bangladesh; from the early teens, children living with neither parent attend more if a grandparent is present" width="440" height="292" loading="lazy" />
+                <figcaption>Children living with neither parent. Averages without controls, so the gaps are descriptive. Data from IPUMS MICS.</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </details>
+      </section>
+
+      <section aria-labelledby="data-heading">
+        <details class="section" open>
+          <summary><h2 id="data-heading">data projects</h2><span class="gist">Philippine censuses, Filipino sugar workers in Hawaii</span></summary>
+          <ul class="entries">
+            <li>
+              <span class="entry-title">Philippine censuses of 1903, 1918, and 1939</span>
+              <p>
+                Turning the scanned volumes of the American-era censuses into tables that can be analyzed, with about 200 tables so far.
+                They cover population, age, literacy, schooling, occupations, farms, and deaths, many of them town by town.
+                Each table is checked against its own printed totals, and the three censuses are linked by present-day city and
+                municipality so that places can be followed over time. For 1939, the provinces from Pampanga to Zamboanga are still to be added.
+              </p>
+              <div class="scan-row">
+                <figure>
+                  <a href="assets/census/1903-table.png"><img src="assets/census/1903-table.png" alt="Scanned printed table of the population of municipalities in Iloilo, La Laguna, Leyte, and other provinces in 1903" width="440" height="367" loading="lazy" /></a>
+                  <figcaption>Part of the 1903 table of population by municipality. “Civilized” is the census's own term; it counted peoples it called “wild” separately.</figcaption>
+                </figure>
+                <figure>
+                  <a href="assets/census/1903-title.png"><img src="assets/census/1903-title.png" alt="Title page of the Census of the Philippine Islands, 1903, Volume II, Population" width="240" height="419" loading="lazy" /></a>
+                  <figcaption>Title page of the 1903 population volume.</figcaption>
+                </figure>
+              </div>
+              <p class="scan-source">Pages from the 1903 census, Volume II. Scans from the University of Michigan copy on the <a href="https://archive.org/details/ajb5834.0002.001.umich.edu">Internet Archive</a>. Select an image to enlarge it.</p>
+            </li>
+            <li>
+              <span class="entry-title">Filipino sugar workers in Hawaii, 1906–1946</span>
+              <p>
+                From 1906, Hawaii's sugar planters recruited Filipino men, and later families, to work in the cane fields.
+                I am transcribing the files that the Hawaiian Sugar Planters' Association kept on these workers and their families,
+                roughly 118,600 of them, along with the surviving passenger lists of ships that brought Filipinos to Honolulu
+                between 1917 and 1934. Linking the two makes it possible to follow people from their hometowns to the plantations and back.
+              </p>
+              <p>
+                I use the files to study return migration during the Great Depression: who was sent home, why, and who was barred from coming back.
+              </p>
+              <p class="scan-source">The files are in the <a href="https://lib.byu.edu/collections/filipino-laborers-collection/about/">Filipino Laborers Collection</a>. Courtesy, BYU–Hawaii University Archives, Joseph F. Smith Library, BYU–Hawaii, Laie, HI 96762.</p>
+            </li>
+            <li>
+              <span class="entry-title">Towns around Mount Pinatubo, 1960–1991</span>
+              <p>
+                Town-level data transcribed for my Mount Pinatubo paper: populations from 1960 to 1980 for nine provinces around the volcano,
+                from the 1980 Census of Population and Housing, and farms and farm area for Pampanga, Tarlac, and Zambales,
+                from the 1971 to 1991 Censuses of Agriculture.
+              </p>
+              <div class="scan-row">
+                <figure>
+                  <a href="assets/census/zambales-table.png"><img src="assets/census/zambales-table.png" alt="Scanned typewritten table of town populations in Zambales in each census from 1903 to 1980" width="500" height="393" loading="lazy" /></a>
+                  <figcaption>Town populations in Zambales, 1903–1980.</figcaption>
+                </figure>
+                <figure>
+                  <a href="assets/census/zambales-map.png"><img src="assets/census/zambales-map.png" alt="Scanned hand-drawn map of Zambales shaded by population density in 1980" width="270" height="380" loading="lazy" /></a>
+                  <figcaption>Population density in Zambales, 1980.</figcaption>
+                </figure>
+              </div>
+              <p class="scan-source">Pages from the Zambales volume of the 1980 census, National Census and Statistics Office. Scans from the <a href="https://archive.org/details/1980CPHPhilippines">Internet Archive</a>. Select an image to enlarge it.</p>
+            </li>
+          </ul>
+        </details>
+      </section>
+
+      <footer>
+        <p>Amherst, Massachusetts · <a href="mailto:esalvador28@amherst.edu">esalvador28@amherst.edu</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
