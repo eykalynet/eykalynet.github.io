@@ -296,6 +296,38 @@ summary:focus-visible {
   font-size: 0.82rem;
 }
 
+.scan-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 8px 0 4px;
+}
+
+.scan-row figure {
+  flex: 1 1 240px;
+  max-width: 270px;
+  margin: 0;
+}
+
+.scan-row figure:first-child {
+  flex: 2 1 300px;
+  max-width: 500px;
+}
+
+.scan-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #c8ccd1;
+}
+
+.scan-row figcaption,
+.entries .scan-source {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
 .abstract > summary {
   width: fit-content;
   color: var(--link);
