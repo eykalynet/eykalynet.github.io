@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Animation, paintings, photographs, and poems by Erika Salvador." />
     <title>Art | Erika Salvador</title>
-    <link rel="stylesheet" href="styles.css?v=20261224e" />
+    <link rel="stylesheet" href="styles.css?v=20261224f" />
+    <script src="tabs.js?v=20261224f" defer></script>
   </head>
   <body>
     <main>
@@ -14,10 +15,10 @@
         <nav aria-label="Pages"><a href="research.html">research</a> <a href="experience.html">experience</a> <a href="honors.html">honors</a> <a href="art.html" aria-current="page">art</a></nav>
       </header>
       <h1 class="visually-hidden">art</h1>
+      <nav class="tabs" aria-label="Sections"><a href="#animation">animation</a> <a href="#paintings">paintings</a> <a href="#photographs">photographs</a> <a href="#poems">poems</a></nav>
 
-      <section aria-labelledby="art-heading">
-        <details class="section" open>
-          <summary><h2 id="art-heading">animation</h2><span class="gist"><em>Pawprints</em>, an animated short</span></summary>
+      <section class="tab" id="animation" aria-labelledby="art-heading">
+        <h2 id="art-heading">animation</h2>
           <ul class="entries">
             <li>
               <div class="item-heading">
@@ -50,12 +51,10 @@
               <p class="scan-source">Stills from the film. No character is based on a real person. Select an image to enlarge it.</p>
             </li>
           </ul>
-        </details>
       </section>
 
-      <section aria-labelledby="paintings-heading">
-        <details class="section" open>
-          <summary><h2 id="paintings-heading">paintings and ink</h2><span class="gist">published in literary magazines</span></summary>
+      <section class="tab" id="paintings" aria-labelledby="paintings-heading">
+        <h2 id="paintings-heading">paintings</h2>
           <div class="gallery">
             <figure>
               <a href="assets/art/orange-revolution.jpg"><img src="assets/art/orange-revolution.jpg" alt="Painting of a woman with closed eyes holding a bunch of sunflowers" width="791" height="1024" loading="lazy" /></a>
@@ -86,12 +85,17 @@
               <figcaption><em>Into the Eye of the Storm</em>, <a href="https://www.brokenantlermag.com/issue-four-art/into-the-eye-of-the-storm-by-erika-lynet-salvador">Broken Antler</a></figcaption>
             </figure>
           </div>
-        </details>
+          <p class="more-art">Also in magazines</p>
+          <ul class="publications">
+            <li><em>Winter Reflections</em>, cover of <a href="https://www.hauntedwordspress.com/contributors">Haunted Words Press</a>, Issue Seven</li>
+            <li><em>The Sole Survivor</em>, <a href="https://star82review.com/12.2/salvador-sole.html">Star 82 Review</a>, Issue 12.2</li>
+            <li><em>Whispered Green</em>, <a href="https://www.thelookingglassreview.com/gallery-issue-i">The Looking Glass Review</a>, Issue I</li>
+            <li><em>Chronicles of Congestion</em>, <a href="https://fliphtml5.com/eisom/fzvw/Issue_Two_Time/">The Art of Life Zine</a>, Issue Two</li>
+          </ul>
       </section>
 
-      <section aria-labelledby="photographs-heading">
-        <details class="section" open>
-          <summary><h2 id="photographs-heading">photographs</h2><span class="gist">published in Watershed Review</span></summary>
+      <section class="tab" id="photographs" aria-labelledby="photographs-heading">
+        <h2 id="photographs-heading">photographs</h2>
           <div class="gallery">
             <figure>
               <a href="assets/art/afternoon-read.jpg"><img src="assets/art/afternoon-read.jpg" alt="A man reads a newspaper on a stool outside a school supply shop in the sun" width="934" height="1400" loading="lazy" /></a>
@@ -110,28 +114,13 @@
               <figcaption><em>Daily Stories</em>, <a href="https://watershedreview.com/art/erika-lynet-salvador/">Watershed Review</a></figcaption>
             </figure>
           </div>
-        </details>
       </section>
 
-      <section aria-labelledby="poems-heading">
-        <details class="section" open>
-          <summary><h2 id="poems-heading">poems</h2><span class="gist"><em>A Plant Has Sprouted</em></span></summary>
+      <section class="tab" id="poems" aria-labelledby="poems-heading">
+        <h2 id="poems-heading">poems</h2>
           <ul class="publications">
             <li><em>A Plant Has Sprouted</em>, <a href="https://midlvlmag.com/erika-lynet-salvador-aphs/">MIDLVLMAG</a>, 2024. A sorrow takes root in the backyard, and the speaker tends it instead of pulling it out.</li>
           </ul>
-        </details>
-      </section>
-
-      <section aria-labelledby="also-heading">
-        <details class="section" open>
-          <summary><h2 id="also-heading">more art in magazines</h2><span class="gist">Haunted Words Press, Star 82 Review, and others</span></summary>
-          <ul class="publications">
-            <li><em>Winter Reflections</em>, cover of <a href="https://www.hauntedwordspress.com/contributors">Haunted Words Press</a>, Issue Seven</li>
-            <li><em>The Sole Survivor</em>, <a href="https://star82review.com/12.2/salvador-sole.html">Star 82 Review</a>, Issue 12.2</li>
-            <li><em>Whispered Green</em>, <a href="https://www.thelookingglassreview.com/gallery-issue-i">The Looking Glass Review</a>, Issue I</li>
-            <li><em>Chronicles of Congestion</em>, <a href="https://fliphtml5.com/eisom/fzvw/Issue_Two_Time/">The Art of Life Zine</a>, Issue Two</li>
-          </ul>
-        </details>
       </section>
 
       <footer>

@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Prizes and selected coursework of Erika Salvador." />
     <title>Honors | Erika Salvador</title>
-    <link rel="stylesheet" href="styles.css?v=20261224e" />
+    <link rel="stylesheet" href="styles.css?v=20261224f" />
+    <script src="tabs.js?v=20261224f" defer></script>
   </head>
   <body>
     <main>
@@ -14,10 +15,10 @@
         <nav aria-label="Pages"><a href="research.html">research</a> <a href="experience.html">experience</a> <a href="honors.html" aria-current="page">honors</a> <a href="art.html">art</a></nav>
       </header>
       <h1 class="visually-hidden">honors</h1>
+      <nav class="tabs" aria-label="Sections"><a href="#awards">honors and awards</a> <a href="#coursework">coursework</a></nav>
 
-      <section aria-labelledby="awards-heading">
-        <details class="section" open>
-          <summary><h2 id="awards-heading">honors and awards</h2><span class="gist">Hamilton, Walker, Howe, and Corbin Prizes</span></summary>
+      <section class="tab" id="awards" aria-labelledby="awards-heading">
+        <h2 id="awards-heading">honors and awards</h2>
           <ul class="entries awards-list">
             <li>
               <div class="item-heading">
@@ -59,12 +60,10 @@
               <p>First Prize, first-year class.</p>
             </li>
           </ul>
-        </details>
       </section>
 
-      <section aria-labelledby="coursework-heading">
-        <details class="section" open>
-          <summary><h2 id="coursework-heading">selected coursework</h2><span class="gist">from international trade to Galois theory</span></summary>
+      <section class="tab" id="coursework" aria-labelledby="coursework-heading">
+        <h2 id="coursework-heading">coursework</h2>
           <div class="course-grid">
             <div>
               <h3>economics</h3>
@@ -97,7 +96,6 @@
               </ul>
             </div>
           </div>
-        </details>
       </section>
 
       <footer>

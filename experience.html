@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Employment, research, and teaching experience of Erika Salvador." />
     <title>Experience | Erika Salvador</title>
-    <link rel="stylesheet" href="styles.css?v=20261224e" />
+    <link rel="stylesheet" href="styles.css?v=20261224f" />
+    <script src="tabs.js?v=20261224f" defer></script>
   </head>
   <body>
     <main>
@@ -14,10 +15,10 @@
         <nav aria-label="Pages"><a href="research.html">research</a> <a href="experience.html" aria-current="page">experience</a> <a href="honors.html">honors</a> <a href="art.html">art</a></nav>
       </header>
       <h1 class="visually-hidden">experience</h1>
+      <nav class="tabs" aria-label="Sections"><a href="#employment">employment</a> <a href="#research">research</a> <a href="#teaching">teaching</a></nav>
 
-      <section aria-labelledby="employment-heading">
-        <details class="section" open>
-          <summary><h2 id="employment-heading">employment</h2><span class="gist">Social Promise, J-PAL and IPA, Schupf Fellowship</span></summary>
+      <section class="tab" id="employment" aria-labelledby="employment-heading">
+        <h2 id="employment-heading">employment</h2>
           <ul class="entries">
             <li>
               <div class="item-heading">
@@ -57,12 +58,10 @@
               <p>Faculty-mentored research fellowship at Amherst College during the summer after my first year.</p>
             </li>
           </ul>
-        </details>
       </section>
 
-      <section aria-labelledby="research-heading">
-        <details class="section" open>
-          <summary><h2 id="research-heading">research experience</h2><span class="gist">economics and statistics at Amherst and UNSW Sydney</span></summary>
+      <section class="tab" id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">research</h2>
           <ul class="entries research-list">
             <li>
               <div class="item-heading">
@@ -95,12 +94,10 @@
               </div>
             </li>
           </ul>
-        </details>
       </section>
 
-      <section aria-labelledby="teaching-heading">
-        <details class="section" open>
-          <summary><h2 id="teaching-heading">teaching experience</h2><span class="gist">teaching assistant and fellow in three departments</span></summary>
+      <section class="tab" id="teaching" aria-labelledby="teaching-heading">
+        <h2 id="teaching-heading">teaching</h2>
           <ul class="entries teaching-list">
             <li>
               <div class="item-heading">
@@ -131,7 +128,6 @@
               <p>Teaching Assistant to <a href="https://www.voxdev.org/caroline-theoharides">Prof. Caroline Theoharides</a></p>
             </li>
           </ul>
-        </details>
       </section>
 
       <footer>

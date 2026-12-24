@@ -80,51 +80,8 @@ header {
   color: var(--muted);
 }
 
-.section > summary {
-  display: flex;
-  align-items: baseline;
-  gap: 16px;
-  padding: 9px 0;
-  cursor: pointer;
-  list-style: none;
-}
-
-.section > summary::-webkit-details-marker {
-  display: none;
-}
-
-.section > summary::after {
-  content: "+";
-  margin-left: auto;
-  color: var(--muted);
-}
-
-.section[open] > summary::after {
-  content: "–";
-}
-
-.section > summary h2 {
-  flex: 0 0 176px;
-}
-
 .gist {
   color: var(--muted);
-}
-
-.section > summary:hover .gist {
-  color: var(--ink);
-}
-
-.section[open] {
-  padding-bottom: 40px;
-}
-
-.section[open] .gist {
-  display: none;
-}
-
-.section[open] > summary {
-  padding-bottom: 14px;
 }
 
 .entries > li + li {
@@ -252,20 +209,6 @@ footer {
     margin-bottom: 36px;
   }
 
-  .section > summary {
-    flex-wrap: wrap;
-    gap: 0 16px;
-  }
-
-  .section > summary h2 {
-    flex: 1;
-  }
-
-  .gist {
-    flex: 0 0 90%;
-    order: 1;
-  }
-
   .item-heading {
     display: block;
   }
@@ -381,10 +324,59 @@ footer {
 
   .pages .gist {
     flex: 1;
-    order: 0;
   }
 
   .gallery {
     column-gap: 14px;
   }
+}
+
+.page-header:has(+ h1 + .tabs) {
+  margin-bottom: 28px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-bottom: 36px;
+}
+
+.tabs a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.tabs a:hover {
+  color: var(--ink);
+}
+
+.tabs a[aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.tab + .tab {
+  margin-top: 48px;
+}
+
+.tab > h2 {
+  margin-bottom: 14px;
+}
+
+.js .tab {
+  margin-top: 0;
+}
+
+.js .tab > h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.more-art {
+  margin: 8px 0 6px;
+  font-weight: 500;
 }
