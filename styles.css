@@ -169,6 +169,7 @@ header {
 .abstract > p,
 .paper-figure figcaption,
 .scan-row figcaption,
+.art-grid figcaption,
 .scan-source {
   color: var(--muted);
   font-size: 0.9rem;
@@ -191,7 +192,8 @@ header {
 }
 
 .paper-figure img,
-.scan-row img {
+.scan-row img,
+.art-grid img {
   display: block;
   width: 100%;
   height: auto;
@@ -286,4 +288,15 @@ footer {
   .course-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin: 16px 0 8px;
+}
+
+.art-grid figure {
+  margin: 0;
 }
