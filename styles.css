@@ -275,6 +275,27 @@ summary:focus-visible {
   outline-offset: 3px;
 }
 
+.entries .highlight {
+  max-width: 680px;
+  margin: 3px 0 6px;
+}
+
+.paper-figure {
+  max-width: 520px;
+  margin: 0 0 8px;
+}
+
+.paper-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.paper-figure figcaption {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
 .abstract > summary {
   width: fit-content;
   color: var(--link);
